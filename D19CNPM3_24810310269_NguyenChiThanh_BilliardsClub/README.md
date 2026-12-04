@@ -1,8 +1,8 @@
 # BÀI TẬP 6.8: HỆ THỐNG QUẢN LÝ BÀN BIDA & DỊCH VỤ GIẢI TRÍ (BILLIARDS CLUB MANAGEMENT SYSTEM)
 
 ## MỤC 1: THÔNG TIN SINH VIÊN
-- **Họ và tên sinh viên:** Lê Ngọc Quyền
-- **Mã sinh viên:** 24810310259
+- **Họ và tên sinh viên:** Nguyễn Chí Thành
+- **Mã sinh viên:** 24810310269
 - **Lớp / Khóa:** D19CNPM3
 - **Môn học:** Lập trình C# / Windows Forms (ADO.NET, Disconnected Model, SqlTransaction & Kiến trúc 3-Tier)
 
@@ -26,7 +26,7 @@
 ---
 
 ## HƯỚNG DẪN CÀI ĐẶT & CHẠY ỨNG DỤNG
-1. Đảm bảo SQL Server đang chạy (ví dụ `localhost\QUYEN` hoặc cập nhật chuỗi kết nối `BilliardsDB` trong `src/GUI/App.config`).
+1. Đảm bảo SQL Server đang chạy.
 2. Chạy script [`Database/ScriptDB.sql`](./Database/ScriptDB.sql) trong SSMS hoặc chạy trực tiếp ứng dụng (lớp `DBConnection` tự động dò instance SQL Server và khởi tạo CSDL nếu chưa tồn tại).
 3. Mở [`src/BilliardsClub.sln`](./src/BilliardsClub.sln) bằng Visual Studio hoặc chạy bằng .NET CLI:
    ```powershell
